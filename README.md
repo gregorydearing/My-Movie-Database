@@ -1,4 +1,4 @@
-# 🎬 My Movies Database
+# 🎬 My Movie Database
 
 A small interactive Python program that lets you manage a movie-rating database:
 list, add, delete, update, show stats, get a random movie, search, and sort.
