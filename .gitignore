@@ -1,0 +1,15 @@
+# IDE / Editor
+.idea/
+*.iml
+.codio/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+
+# OS
+.DS_Store
