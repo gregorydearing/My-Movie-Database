@@ -37,5 +37,3 @@ pytest -q
 ## 📄 License
 
 MIT License © 2025 Gregory Dearing
-
----
